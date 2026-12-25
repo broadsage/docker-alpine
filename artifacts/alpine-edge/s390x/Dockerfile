@@ -1,3 +1,3 @@
 FROM scratch
-ADD alpine-minirootfs-20260805-s390x.tar.gz /
+ADD alpine-minirootfs-3.26.0_alpha20261225-s390x.tar.gz /
 CMD ["/bin/sh"]
